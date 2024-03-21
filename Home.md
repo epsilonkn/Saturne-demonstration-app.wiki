@@ -60,4 +60,22 @@ La Fenêtre de modification va alors s'ouvrir, permettant les modifications du w
 
 > Note 2 : Les boutons "Supprimer" et "Modifier" sont liés au widget ouvert, ils permettent respectivement de le supprimer et de le modifier ( attention, toute action est irréversible ! )
 
+Une fois les éléments ajouté, vous pouvez tester votre interface via le bouton "Aperçu", et copier le code via le bouton "Copier" ( la fonction de copie écrase le presse-papier actuel pour le remplacer par le code ).
+
 ## Divers
+
+### Paramètres de l'application : 
+
+Résolution : dimensions souhaitées de l'interface principale, est écrasée par le paramètre plein écran.
+
+Plein écran : Affichage de l'interface principale en plein écran.
+
+Afficher les tooltip : affichage des boites d'aide sous certaines fonctionnalités de l'application ( ex : les paramètres des widgets, les boutons de l'application ).
+
+Niveau de détails : niveau d'affichage des paramètres des widgets, simple affiche les paramètres de base, normal affiche la majorité des paramètres, complet affiche l'entièreté des paramètres.
+
+Langue :  permet de changer la langue de l'application, n'a pas d'effet sur les paramètres des widgets qui sont affichés en anglais par défaut ; langues disponibles : français, anglais, japonais
+
+Couleur : couleur de l'application ; couleur implémentées : bleu, bleu foncé, vert
+
+Thème : Thème de l'application, thèmes de l'application : foncé, clair, système ( soit le thème utilisé par votre ordinateur )
