@@ -79,3 +79,13 @@ Langue :  permet de changer la langue de l'application, n'a pas d'effet sur les 
 Couleur : couleur de l'application ; couleur implémentées : bleu, bleu foncé, vert
 
 Thème : Thème de l'application, thèmes de l'application : foncé, clair, système ( soit le thème utilisé par votre ordinateur )
+
+### raccourcis clavier de l'interface principale : 
+
+Alt + p : ouvre les paramètres
+Contrôle + c : copie le code
+Contrôle + p : ouvre l'aperçu de la fenêtre
+Contrôle + o : ouvre la fenêtre des projets
+Contrôle + a : ouvre la fenêtre d'ajout d'un widget
+Contrôle + m : modifie le widget ouvert
+Contrôle + w : supprime le widget ouvert
