@@ -84,8 +84,13 @@ Thème : Thème de l'application, thèmes de l'application : foncé, clair, syst
 
 Alt + p : ouvre les paramètres
 Contrôle + c : copie le code
+
 Contrôle + p : ouvre l'aperçu de la fenêtre
+
 Contrôle + o : ouvre la fenêtre des projets
+
 Contrôle + a : ouvre la fenêtre d'ajout d'un widget
+
 Contrôle + m : modifie le widget ouvert
+
 Contrôle + w : supprime le widget ouvert
