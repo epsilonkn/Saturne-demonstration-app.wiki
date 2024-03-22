@@ -49,7 +49,7 @@ Une fois le projet créé, appuyez sur son bouton correspondant à gauche. Une i
 ## Ajouter des éléments dans l'interface
 
 Une fois le projet ouvert, l'interface principale s'ouvre. 
-Pour ajouter un élément dans notre projet, il suffit de cliquer sur le bouton "Ajouter", puis de sélectionner le widget désiré dans la fenêtre ouverte.
+Pour ajouter un élément dans le projet, il suffit de cliquer sur le bouton "Ajouter", puis de sélectionner le widget désiré dans la fenêtre ouverte.
 
 ![](https://private-user-images.githubusercontent.com/122348530/315355077-1703302a-551c-4177-9bc5-a68061a16eda.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTEwMzMyNzEsIm5iZiI6MTcxMTAzMjk3MSwicGF0aCI6Ii8xMjIzNDg1MzAvMzE1MzU1MDc3LTE3MDMzMDJhLTU1MWMtNDE3Ny05YmM1LWE2ODA2MWExNmVkYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzIxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMyMVQxNDU2MTFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NDlhNzg4MDVmZDliMGRlMmNmODA4ZDc0ZGFjZTQ0M2JiNjRjYmViMGMyNTcxNmFiNWVmMThlNzVhNWM3NmIxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.lOsu4Y2fNbVlxE1RWWUeIrB3vRKPDpQR7PRH_gyPwAg)
 
