@@ -4,7 +4,7 @@ Saturne est une application de création d'interfaces custom Tkinter.
 Important : Ceci est un démonstrateur de l'application, ne comprenant que des notions de python du niveau terminal de NSI,
 Pour utiliser la version finale de l'application, Veuillez utiliser l'application du dépôt [Saturne-main-app](https://github.com/epsilonkn/Saturne-main-app)
 
-Saturne utilise la librairie custom tkinter, pour plus d'information sur cette dernière : [https://customtkinter.tomschimansky.com/documentation/](documentation custom tkinter)
+Saturne utilise la librairie custom tkinter, pour plus d'information sur cette dernière : [documentation custom tkinter](https://customtkinter.tomschimansky.com/documentation/)
 
 
 
